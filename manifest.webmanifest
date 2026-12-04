@@ -1,0 +1,14 @@
+{
+  "name": "₱5,000 Paper Trading",
+  "short_name": "Paper Trade",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "description": "Paper-trading dashboard for two pretend ₱5,000 accounts. Not financial advice.",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Paper Trade">
+  <meta name="description" content="Paper-trading dashboard for two pretend ₱5,000 accounts. Not financial advice.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <title>₱5,000 paper trading</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <p class="eyebrow">Paper trading · not financial advice</p>
+      <h1>₱5,000 paper trading</h1>
+      <p id="asOf" class="asof">Loading…</p>
+    </header>
+
+    <p id="error" class="error" hidden></p>
+
+    <section id="headlines" class="accounts" aria-live="polite"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Daily equity</h2>
+        <p id="chartCaption" class="caption">Values in pesos, from a ₱5,000 start.</p>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="equityChart" role="img" aria-label="Equity line chart in pesos"></canvas>
+        <div id="svgChart" hidden></div>
+      </div>
+      <ul id="chartLegend" class="legend"></ul>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head row">
+        <div>
+          <h2>Daily log</h2>
+          <p class="caption">UTC close dates (8:00 AM Manila that morning).</p>
+        </div>
+        <div class="segmented" role="tablist" aria-label="Daily log account">
+          <button type="button" id="tab-a1" role="tab" aria-selected="true" data-table="account1">Account 1</button>
+          <button type="button" id="tab-a2" role="tab" aria-selected="false" data-table="account2">Account 2</button>
+        </div>
+      </div>
+      <div id="dailyTable" class="table-scroll"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Trade log</h2>
+      </div>
+      <div id="tradeLog" class="table-scroll"></div>
+    </section>
+
+    <footer class="note">
+      <p><strong>Paper only — not financial advice.</strong> These are pretend ₱5,000 accounts, not real trades or a recommendation to invest. A few days of results cannot tell you whether a strategy works. Trend-following can sit in cash for months.</p>
+      <p>The rule holds a coin only when its daily close is above its own 50-day average. A signal is taken at the close of day t and any paper trade is filled at the close of day t+1, with a 0.30% cost per side. Cash earns 0%.</p>
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
