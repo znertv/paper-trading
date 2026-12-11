@@ -3,22 +3,22 @@
   "canvasId": "17eeebf6-9fc3-4167-a673-33d95d5191d0",
   "startCashPhp": 5000.0,
   "headlines": {
-    "days": 8,
+    "days": 9,
     "startDate": "2026-12-02",
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "account1Equity": 5000.0,
     "account1ChangePhp": 0.0,
     "account1ChangePct": 0.0,
-    "account1BhEquity": 4280.97,
-    "account1VsBhPhp": 719.03,
+    "account1BhEquity": 3980.93,
+    "account1VsBhPhp": 1019.07,
     "account1Peak": 5000.0,
     "account1MaxDrawdownPct": 0.0,
     "account1Position": "cash",
     "account2Equity": 5000.0,
     "account2ChangePhp": 0.0,
     "account2ChangePct": 0.0,
-    "account2BhEquity": 4419.68,
-    "account2VsBhPhp": 580.32,
+    "account2BhEquity": 4176.36,
+    "account2VsBhPhp": 823.64,
     "account2Peak": 5000.0,
     "account2MaxDrawdownPct": 0.0,
     "account2Position": "all cash"
@@ -601,6 +601,79 @@
             "signal": "cash",
             "position": "cash",
             "php": 52.18,
+            "qty": 0.0,
+            "sleeveCash": 1250.0,
+            "sleeveEquity": 1250.0
+          }
+        ]
+      }
+    },
+    {
+      "day": 9,
+      "date": "2026-12-10",
+      "account1": {
+        "equity": 5000.0,
+        "dailyChange": 0.0,
+        "position": "cash",
+        "bhEquity": 3980.93,
+        "bhDailyChange": -300.04,
+        "btcUsd": 46884.03,
+        "btcSma50": 66351.3675,
+        "btcPhp": 3003792.0,
+        "vsSmaPct": -29.3398,
+        "signal": "cash"
+      },
+      "account2": {
+        "equity": 5000.0,
+        "dailyChange": 0.0,
+        "position": "all cash",
+        "bhEquity": 4176.36,
+        "bhDailyChange": -243.32,
+        "coins": [
+          {
+            "symbol": "BTC",
+            "usdClose": 46884.03,
+            "sma50": 66351.3675,
+            "vsSmaPct": -29.3398,
+            "signal": "cash",
+            "position": "cash",
+            "php": 3003792.0,
+            "qty": 0.0,
+            "sleeveCash": 1250.0,
+            "sleeveEquity": 1250.0
+          },
+          {
+            "symbol": "ETH",
+            "usdClose": 1448.06,
+            "sma50": 1911.0988,
+            "vsSmaPct": -24.2289,
+            "signal": "cash",
+            "position": "cash",
+            "php": 92840.3,
+            "qty": 0.0,
+            "sleeveCash": 1250.0,
+            "sleeveEquity": 1250.0
+          },
+          {
+            "symbol": "SOL",
+            "usdClose": 57.94,
+            "sma50": 79.6925,
+            "vsSmaPct": -27.2955,
+            "signal": "cash",
+            "position": "cash",
+            "php": 3713.8,
+            "qty": 0.0,
+            "sleeveCash": 1250.0,
+            "sleeveEquity": 1250.0
+          },
+          {
+            "symbol": "XRP",
+            "usdClose": 0.7804,
+            "sma50": 1.0411,
+            "vsSmaPct": -25.0408,
+            "signal": "cash",
+            "position": "cash",
+            "php": 50.01,
             "qty": 0.0,
             "sleeveCash": 1250.0,
             "sleeveEquity": 1250.0
